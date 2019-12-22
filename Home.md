@@ -1,6 +1,6 @@
 # Introdução
 
-Essa Wiki representante uma breve tentativa de como instalar e usar o GeoRoad. Todas as possibilidades não foram exploradas, até porque ainda não foram nem testadas, mas essa é pelo menos uma visão básica de como usar o complemento. Apesar da maioria dos screenshots serem do Windows, esse plugin também foi testado para o Linux e provavelmente funciona no OSX (?). 
+Essa Wiki representa uma breve tentativa de como instalar e usar o GeoRoad. Todas as possibilidades não foram exploradas, até porque ainda não foram nem testadas, mas essa é pelo menos uma visão básica de como usar o complemento. Apesar da maioria dos screenshots serem do Windows, esse plugin também foi testado para o Linux e provavelmente funciona no OSX (?). 
 
 Se quiser saber mais detalhes do funcionamento do plugin esse [artigo]([GeoRoad.pdf](https://github.com/matheusfillipe/Topografia/files/3991135/GeoRoad.pdf)) pode ajudar: [GeoRoad.pdf](https://github.com/matheusfillipe/Topografia/files/3991135/GeoRoad.pdf). Essa wiki pode ser obtida como pdf aqui:
 [GeoRoad_referenciado.pdf](https://github.com/matheusfillipe/Topografia/files/3991574/GeoRoad_referenciado.pdf)
