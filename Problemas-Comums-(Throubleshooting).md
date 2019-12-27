@@ -31,4 +31,11 @@ Como isso não é ideal em um projeto não foi considerado na construção do pr
 
 # O traçado horizontal em dxf possue espaços vazios
 
-Aumente a profundidade na hora de extraí-lo.
+Aumente a profundidade na hora de extraí-lo. Esse valor deve ser maior que a diferença entre a menor e maior cota do seu greide.
+
+![image](https://user-images.githubusercontent.com/24435787/71495921-1179f280-282f-11ea-9374-7b5342bbee64.png)
+
+# O visualizador 3D não mostra nada além de uma tela escura
+
+Tente afastar o zoom com o scrool do mouse ou rodar a visão arrastando o botão esquerdo para ver o modelo. Isso pode acontecer dependendo da orientação de seu traçado. Caso não funcionar tente reiniciar o Qgis.
+
